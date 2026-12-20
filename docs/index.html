@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Cellio.ai • Community projects & printer studio</title>
+<meta name="description" content="Explore maker projects, customize 3D-printed kits and plan printers for schools and print farms with Cellio Lab.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/atlas.webp" as="image">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="community.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#explore">Skip to projects</a>
+<header><div class="wrap top">
+<a class="logo" href="#home" aria-label="Cellio.ai home"><img width="37" height="37" alt="" src="assets/mark.svg">cellio<span>.ai</span></a>
+<nav id="nav" aria-label="Main">
+<a href="#explore" data-nav="explore">Explore</a><a href="#studio" data-nav="studio">Printer Studio</a><a href="#farms" data-nav="farms">Print Farms</a><a href="#market" data-nav="market">Marketplace</a>
+</nav>
+<div class="tools">
+<button data-act="saved" title="Saved projects" aria-label="Saved projects" class="iconbtn" id="saved"></button>
+<button data-act="bag" title="Kit list" aria-label="Kit list" class="iconbtn" id="bag"></button>
+<i class="split"></i>
+<button class="pill dark" data-act="new" id="create" aria-label="New project"></button>
+<button class="iconbtn mobile" aria-label="Menu" aria-expanded="false" data-act="menu" id="menu"></button>
+</div>
+</div></header>
+<main id="main"><noscript>Please enable JavaScript to explore the project catalogue.</noscript></main>
+<footer><div class="wrap foot"><div><strong>cellio.ai</strong> &nbsp; © 2026</div><div class="links"><a href="https://celliolab.com/" target="_blank" rel="noopener">Cellio Lab</a><a href="https://celliolab.com/#guide" target="_blank" rel="noopener">Material guide</a><a href="mailto:sales@celliolab.com?subject=Cellio.ai%20build%20support">Build support</a><button data-act="new">List a project</button></div></div>
+<p class="wrap small">Prototype catalogue · Sample builds, creators and estimates in CAD. Cellio Lab confirms specifications, pricing and availability by email.</p></footer>
+<dialog id="dialog" aria-labelledby="heading"></dialog>
+<div id="toast" role="status"></div>
+</body></html>
