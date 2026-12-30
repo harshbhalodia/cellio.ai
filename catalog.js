@@ -185,7 +185,9 @@ const DB = {
       "cat": "Motion",
       "spec": "2 motors + 2 wheels",
       "desc": "Rover drivetrain. Confirm gearbox speed, mounting size and shaft fit.",
-      "opts": null
+      "opts": null,
+      "img": "photos/tt.png",
+      "photo": "https://www.robotshop.com/products/dagu-65mm-wheel-pair-tt-3-6v-dc-gear-motor"
     },
     {
       "id": "sg90",
@@ -193,7 +195,9 @@ const DB = {
       "cat": "Motion",
       "spec": "9 g • positional",
       "desc": "Try a small gate or pointer. Confirm travel and connector orientation.",
-      "opts": null
+      "opts": null,
+      "img": "photos/sg90.png",
+      "photo": "https://www.daraz.com.np/products/servo-motor-tower-pro-sg-90-micro-servo-motor-mini-servo-motor-i125581098.html"
     },
     {
       "id": "hc",
@@ -201,7 +205,9 @@ const DB = {
       "cat": "Sensors",
       "spec": "Distance sensing",
       "desc": "Measure obstacle distance. Confirm signal voltage compatibility with your controller.",
-      "opts": null
+      "opts": null,
+      "img": "photos/hc.png",
+      "photo": "https://rapidroboticsaustralia.com/products/hc-sr04-ultrasonic-module-distance-measuring-sensor"
     },
     {
       "id": "wire",
@@ -213,7 +219,9 @@ const DB = {
         "Male–female",
         "Male–male",
         "Female–female"
-      ]
+      ],
+      "img": "photos/wire.png",
+      "photo": "https://www.mercadolibre.com.ec/cable-jumper-40-pines-20cm-para-protoboard-arduino-dupont/up/MECU2434196769"
     },
     {
       "id": "bread",
@@ -221,7 +229,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "400 points",
       "desc": "Test a circuit before soldering. Check the power rail layout.",
-      "opts": null
+      "opts": null,
+      "img": "photos/bread.png",
+      "photo": "https://www.studentselectronics.com/product/31043105/Breadboard-Half-Size-400-Points"
     },
     {
       "id": "screws",
@@ -238,7 +248,9 @@ const DB = {
         "20 mm",
         "25 mm",
         "30 mm"
-      ]
+      ],
+      "img": "photos/screws.png",
+      "photo": "https://www.ebay.com/itm/373451651096"
     },
     {
       "id": "nut",
@@ -246,7 +258,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "25 pieces",
       "desc": "Fit a printed nut trap. Confirm the width across flats.",
-      "opts": null
+      "opts": null,
+      "img": "photos/nut.png",
+      "photo": "https://www.tsourosmarine.gr/el/bides-paksimadia-rodeles/9496-paksimadi-eksagono-a2-din-934.html"
     },
     {
       "id": "insert",
@@ -254,7 +268,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "100 pieces • 5.7 mm",
       "desc": "Reusable threads for printed housings. Test the pilot hole first.",
-      "opts": null
+      "opts": null,
+      "img": "photos/insert.png",
+      "photo": "https://szinsail.en.made-in-china.com/product/RsgJPZexXMkV/China-Rx-M3X5-7-3D-Printing-Threaded-Inserts-M3X5-7.html"
     },
     {
       "id": "motor",
@@ -262,7 +278,9 @@ const DB = {
       "cat": "Motion",
       "spec": "5 V • ULN2003",
       "desc": "A geared stepper and matching driver for slow, indexed motion.",
-      "opts": null
+      "opts": null,
+      "img": "photos/motor.png",
+      "photo": "https://www.flyrobo.in/28byj-48-5v-stepper-motor-with-uln2003-driver-board"
     },
     {
       "id": "uno",
@@ -270,7 +288,9 @@ const DB = {
       "cat": "Boards",
       "spec": "Controller",
       "desc": "USB controller for classroom sensors and the optical counter.",
-      "opts": null
+      "opts": null,
+      "img": "photos/uno.png",
+      "photo": "https://store-usa.arduino.cc/products/arduino-uno-rev3"
     },
     {
       "id": "ir",
@@ -278,7 +298,9 @@ const DB = {
       "cat": "Sensors",
       "spec": "Adafruit 2167",
       "desc": "Paired optical transmitter and receiver for the batch counter.",
-      "opts": null
+      "opts": null,
+      "img": "photos/ir.png",
+      "photo": "https://www.adafruit.com/product/2167"
     },
     {
       "id": "usb",
@@ -286,7 +308,9 @@ const DB = {
       "cat": "Cables",
       "spec": "USB-A to USB-B",
       "desc": "Programming cable for the UNO R3. Tell us which computer port you have.",
-      "opts": null
+      "opts": null,
+      "img": "photos/usb.png",
+      "photo": "https://business.currys.co.uk/catalogue/computing/components-upgrades/cables-adaptors-power/logik-lusb18m23-usb-a-to-usb-b-cable-1-8-m/N351321W"
     },
     {
       "id": "tie",
@@ -298,7 +322,9 @@ const DB = {
         "120 mm",
         "150 mm",
         "180 mm"
-      ]
+      ],
+      "img": "photos/tie.png",
+      "photo": "https://lotex24.at/lange-Kabelbinder-100-Stueck-Weiss-100-x-25-mm-Kabelweg-Halter"
     },
     {
       "id": "plug",
@@ -306,7 +332,9 @@ const DB = {
       "cat": "Cables",
       "spec": "2 pin • 2 mm",
       "desc": "For removable low-voltage connections. Confirm polarity before use.",
-      "opts": null
+      "opts": null,
+      "img": "photos/plug.png",
+      "photo": "https://www.ebay.co.uk/itm/266567615559"
     },
     {
       "id": "pivot",
@@ -314,7 +342,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "1 M4 pivot set",
       "desc": "One partially threaded M4 × 25 mm bolt, three flat washers and a nylon locknut.",
-      "opts": null
+      "opts": null,
+      "img": "photos/pivot.png",
+      "photo": "https://shimojima.jp/shop/g/g2500201097840/"
     },
     {
       "id": "case",
@@ -322,7 +352,9 @@ const DB = {
       "cat": "Accessories",
       "spec": "Custom fit",
       "desc": "A nonconductive case for your board. Include the board revision and cable clearance.",
-      "opts": null
+      "opts": null,
+      "img": "photos/case.png",
+      "photo": "https://makerbazar.in/products/transparent-plastic-case-for-arduino-uno-r3"
     },
     {
       "id": "temp",
@@ -330,7 +362,9 @@ const DB = {
       "cat": "Sensors",
       "spec": "Environmental sensing",
       "desc": "Compare temperature, humidity and pressure during an experiment.",
-      "opts": null
+      "opts": null,
+      "img": "photos/temp.png",
+      "photo": "https://www.pishop.ca/product/bme280-breakout-temperature-pressure-humidity-sensor/"
     },
     {
       "id": "power",
@@ -338,7 +372,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "4 cells • wired",
       "desc": "Battery holder with leads. Cells excluded. Check the required voltage.",
-      "opts": null
+      "opts": null,
+      "img": "photos/power.png",
+      "photo": "https://sta-eletronica.com.br/produtos/acessorios-para-baterias/porta-pilhas/porta-pilhas-4xaa_4"
     },
     {
       "id": "micro",
@@ -346,7 +382,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "170 points",
       "desc": "A compact prototyping surface for a small circuit.",
-      "opts": null
+      "opts": null,
+      "img": "photos/micro.png",
+      "photo": "https://vetco.net/products/vupn6674_170-point_mini_breadboard_white"
     },
     {
       "id": "pads",
@@ -354,7 +392,9 @@ const DB = {
       "cat": "Hardware",
       "spec": "1 pair",
       "desc": "Two equal pads to hold a pair of matched sensor modules.",
-      "opts": null
+      "opts": null,
+      "img": "photos/pads.png",
+      "photo": "https://www.ubuy.com.zm/product/FFEP5AKA2-oafhzmao-120-pcs-double-sided-tape-heavy-duty-pre-cut-mounting-tape-adhesvie-tape-waterproof-removable-sticky-pad-for-wall-hanging-photos-acoustic"
     },
     {
       "id": "b01",
@@ -365,7 +405,9 @@ const DB = {
       "desc": "USB desktop companion with a Cellio stand.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/ESP32-S3-Touch-AMOLED-1.64.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b01.png",
+      "photo": "https://elektroweb.pl/pl/esp32/2221-esp32-s3-waveshare-dotykowy-amoled-164-280x456-qspi-wi-fi-ble-karta-sd.html"
     },
     {
       "id": "b02",
@@ -376,7 +418,9 @@ const DB = {
       "desc": "Circular focus timer or desk companion.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-amoled-1.32.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b02.png",
+      "photo": "https://www.papertownafrica.co.za/product/waveshare-esp32-s3-1-32-inch-amoled-round-touch-display-development-board/"
     },
     {
       "id": "b03",
@@ -387,7 +431,9 @@ const DB = {
       "desc": "M09 local count and reset screen.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b03.png",
+      "photo": "https://thepihut.com/products/esp32-s2-2-8-capacitive-touch-development-board?srsltid=AfmBOoo1LFfrZlpMkmJCSNeMyMeFdV_QCY8LhOXjVJL33R_gVXZQWTzr"
     },
     {
       "id": "b04",
@@ -398,7 +444,9 @@ const DB = {
       "desc": "Packing station with large batch buttons.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm?sku=25948",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b04.png",
+      "photo": "https://www.bastelgarage.ch/esp32-s3-4-3inch-capacitive-touch-display-development-board-800x480"
     },
     {
       "id": "b05",
@@ -409,7 +457,9 @@ const DB = {
       "desc": "Workshop production and queue display.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-lcd-7.htm?sku=27078",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b05.png",
+      "photo": "https://hubtronics.in/esp32-s3-touch-lcd-7inch"
     },
     {
       "id": "b06",
@@ -420,7 +470,9 @@ const DB = {
       "desc": "Machine dashboard with an inspection preview.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/product/iot-communication/short-range-wireless/esp32-p4-wifi6-touch-lcd-7b.htm",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b06.png",
+      "photo": "https://b2b.berrybase.de/Sensoren-/-Module/Displays/LC-Displays/Waveshare-ESP32-P4-WIFI6-Dev-Board-7-IPS-HMI-Touchscreen-WiFi-BT5-USB-MIPI-Audio-32MB-Flash/"
     },
     {
       "id": "b07",
@@ -431,7 +483,9 @@ const DB = {
       "desc": "M08 manual angle selector or M09 batch preset knob.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-dial-v1-1",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b07.png",
+      "photo": "https://thepihut.com/products/m5stack-dial-v1-1"
     },
     {
       "id": "b08",
@@ -442,7 +496,9 @@ const DB = {
       "desc": "Voice-enabled Cellio desk terminal with local AI on a PC.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-cores3-esp32s3-iot-development-kit-v1b",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b08.png",
+      "photo": "https://thepihut.com/products/ir-unit"
     },
     {
       "id": "b09",
@@ -453,7 +509,9 @@ const DB = {
       "desc": "Flush-mounted job tally and set-point selector.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-din-meter-v1-1-with-m5stamps3a",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b09.png",
+      "photo": "https://shop.m5stack.com/products/m5stack-din-meter-v1-1-with-m5stamps3a"
     },
     {
       "id": "b10",
@@ -464,7 +522,9 @@ const DB = {
       "desc": "Portable bin lookup and inventory entry.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b10.png",
+      "photo": "https://www.hackster.io/news/m5stack-refreshes-the-cardputer-with-the-cardputer-adv-now-with-integrated-imu-and-bigger-battery-c4e457ce7b74"
     },
     {
       "id": "b11",
@@ -475,7 +535,9 @@ const DB = {
       "desc": "PC resource monitor or meeting timer.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://lilygo.cc/products/t-display-s3-amoled",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b11.png",
+      "photo": "https://allegro.pl/oferta/esp32-s3-lilygo-t-display-s3-amoled-1-91-wifi-bt-17811768480"
     },
     {
       "id": "b12",
@@ -486,7 +548,9 @@ const DB = {
       "desc": "Handheld rover status console.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://lilygo.cc/products/t-display-s3-pro",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b12.png",
+      "photo": "https://www.bastelgarage.ch/lilygo-t-display-s3-pro-with-2-33-inch-touch-display"
     },
     {
       "id": "b13",
@@ -497,7 +561,9 @@ const DB = {
       "desc": "Push-to-talk desktop assistant.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/atom-echos3r-smart-speaker-dev-kit",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b13.png",
+      "photo": "https://trustmate.io/en/p/botland-store/product/27570/atom-voices3r-programmable-speaker-esp32-m5stack-c126-echo"
     },
     {
       "id": "b14",
@@ -508,7 +574,9 @@ const DB = {
       "desc": "Mini talking desk companion.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/atoms3r-ai-chatbot-kit-8mb-psram-v1b",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b14.png",
+      "photo": "https://botland.store/atom-series/26863-atoms3r-ai-chatbot-atoms3r-development-kit-with-atomic-echo-base-voice-recognition-module-m5stack-k147-6972934175908.html"
     },
     {
       "id": "b15",
@@ -519,7 +587,9 @@ const DB = {
       "desc": "Handheld motion lab and gesture remote.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5sticks3-esp32s3-mini-iot-dev-kit",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b15.png",
+      "photo": "https://eleshop.jp/shop/g/gQ2K315/"
     },
     {
       "id": "b16",
@@ -530,7 +600,9 @@ const DB = {
       "desc": "Reusable parts-bin label.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-esp32-core-ink-development-kit1-54-elnk-display",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b16.png",
+      "photo": "https://mauser.pt/096-9311/m5stack-coreink-modulo-ecra-e-ink-1-54-para-m5stack"
     },
     {
       "id": "b17",
@@ -541,7 +613,9 @@ const DB = {
       "desc": "Calendar, order backlog or inventory shelf display.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://lilygo.cc/products/t5-4-7-inch-e-paper-v2-3",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b17.png",
+      "photo": "https://lilygo.cc/products/t5-4-7-inch-e-paper-v2-3"
     },
     {
       "id": "b18",
@@ -552,7 +626,9 @@ const DB = {
       "desc": "Print-farm job queue or classroom timetable.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/reTerminal-E1001-p-6534.html",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b18.png",
+      "photo": "https://www.fruugoaustralia.com/seeed-studio-reterminal-e1001-monochrome-epaper-display-75-inch-open-source-monochrome-epaper-display-powered-by-esp32-s3/p-450518978"
     },
     {
       "id": "b19",
@@ -563,7 +639,9 @@ const DB = {
       "desc": "Local voice interface for a computer.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/ReSpeaker-Lite-Voice-Assistant-Kit-Full-Kit-of-2-Mic-Array-pre-soldered-XIAO-ESP32S3-Mono-Enclosed-Speaker-and-Enclosure.html",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b19.png",
+      "photo": "https://th.cytron.io/p-respeaker-lite-voice-assistant-kit"
     },
     {
       "id": "b20",
@@ -574,7 +652,9 @@ const DB = {
       "desc": "Plug-in science instrument.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/5691",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b20.png",
+      "photo": "https://thepihut.com/products/adafruit-esp32-s3-reverse-tft-feather-4mb-flash-2mb-psram-stemma-qt"
     },
     {
       "id": "b21",
@@ -585,7 +665,9 @@ const DB = {
       "desc": "R03 rover camera or M08 photography trigger.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b21.png",
+      "photo": "https://www.kiwi-electronics.com/en/seeed-studio-xiao-esp32s3-sense-11430"
     },
     {
       "id": "b22",
@@ -596,7 +678,9 @@ const DB = {
       "desc": "Fixed-angle robot camera module.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/atoms3r-camera-kit",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b22.png",
+      "photo": "https://www.bastelgarage.ch/m5stack-atoms3r-kamera-kit-8mb-psram"
     },
     {
       "id": "b23",
@@ -607,7 +691,9 @@ const DB = {
       "desc": "Check that a packing tray contains the right parts.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/unitv2-ai-camera-gc2145",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b23.png",
+      "photo": "https://www.mouser.com/new/m5stack/m5stack-unitv2-ai-camera/"
     },
     {
       "id": "b24",
@@ -618,7 +704,9 @@ const DB = {
       "desc": "Line-following or colour-blob robot vision.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://openmv.io/products/openmv-cam-rt",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b24.png",
+      "photo": "https://openmv.io/products/openmv-cam-rt"
     },
     {
       "id": "b25",
@@ -629,7 +717,9 @@ const DB = {
       "desc": "Visual inspection for repeated moulded or printed parts.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://openmv.io/products/openmv-n6",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b25.png",
+      "photo": "https://openmv.io/products/openmv-n6"
     },
     {
       "id": "b26",
@@ -640,7 +730,9 @@ const DB = {
       "desc": "Edge vision and distance experiment.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nicla-vision",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b26.png",
+      "photo": "https://botland.store/arduino-nicla/21202-arduino-nicla-vision-abx00051-7630049203037.html"
     },
     {
       "id": "b27",
@@ -651,7 +743,9 @@ const DB = {
       "desc": "Trainable parts sorting demonstrator.",
       "hint": "Vision module • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.dfrobot.com/product-2995.html",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b27.png",
+      "photo": "https://www.botnroll.com/pt/outros/6125-huskylens-2-0-sensor-vis-o-artificial-ai-c-6-tops-llm-mc.html"
     },
     {
       "id": "b28",
@@ -662,7 +756,9 @@ const DB = {
       "desc": "Teach a robot to follow a colour or tag.",
       "hint": "Vision module • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.dfrobot.com/product-1922.html",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b28.png",
+      "photo": "https://thepihut.com/products/gravity-huskylens-an-easy-to-use-ai-machine-vision-sensor?srsltid=AfmBOorCRuj67hSFbqoNNUCoUz-cHWwc5TmmfvsQflJzDIS-HuSLZUfe"
     },
     {
       "id": "b29",
@@ -673,7 +769,9 @@ const DB = {
       "desc": "Low-cost USB dashboard bridge or camera gateway.",
       "hint": "Linux computer • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b29.png",
+      "photo": "https://edatec.cn/sbc/ZERO_2W"
     },
     {
       "id": "b30",
@@ -684,7 +782,9 @@ const DB = {
       "desc": "Local multi-camera inspection hub.",
       "hint": "Linux computer • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b30.png",
+      "photo": "https://www.elektormagazine.fr/raspberry-pi-5"
     },
     {
       "id": "b31",
@@ -695,7 +795,9 @@ const DB = {
       "desc": "M09 wireless count logger.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b31.png",
+      "photo": "https://shop.funk24.net/Raspberry-Pi-Pico-2-W"
     },
     {
       "id": "b32",
@@ -706,7 +808,9 @@ const DB = {
       "desc": "Plug-in rover controller for a breadboard kit.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nano-esp32-with-headers",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b32.png",
+      "photo": "https://www.icshop.com.tw/products/368030501993"
     },
     {
       "id": "b33",
@@ -717,7 +821,9 @@ const DB = {
       "desc": "M09 networked counter with a local status indicator.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/uno-r4-wifi",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b33.png",
+      "photo": "https://www.bitmi.ro/electronica/placa-de-dezvoltare-originala-arduino-uno-r4-wifi-11134.html"
     },
     {
       "id": "b34",
@@ -728,7 +834,9 @@ const DB = {
       "desc": "Wired batch timer and data recorder.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nano-r4",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b34.png",
+      "photo": "https://uk.rs-online.com/web/p/arduino/0590931"
     },
     {
       "id": "b35",
@@ -739,7 +847,9 @@ const DB = {
       "desc": "Motion classifier for a balance or vibration lesson.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b35.png",
+      "photo": "https://www.switch-science.com/products/8146"
     },
     {
       "id": "b36",
@@ -750,7 +860,9 @@ const DB = {
       "desc": "Connected shelf button or smart desk switch.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b36.png",
+      "photo": "https://www.antratek.nl/seeed-studio-xiao-esp32c6"
     },
     {
       "id": "b37",
@@ -761,7 +873,9 @@ const DB = {
       "desc": "Compact cord winder controller or USB button pad.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b37.png",
+      "photo": "https://robocraze.com/products/seeed-studio-xiao-rp2350-development-board-support-micropython"
     },
     {
       "id": "b38",
@@ -772,7 +886,9 @@ const DB = {
       "desc": "Workshop-to-shed inventory sensor experiment.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/5714",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b38.png",
+      "photo": "https://opencircu.it/product/adafruit-feather-rp2040-rfm95-lora-radio"
     },
     {
       "id": "b39",
@@ -783,7 +899,9 @@ const DB = {
       "desc": "Desk occupancy indicator or room comfort monitor.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/5426",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b39.png",
+      "photo": "https://www.electromaker.io/shop/product/adafruit-qt-py-esp32-s3-wifi-dev-board-with-stemma-qt-8-mb-flash-no-psram"
     },
     {
       "id": "b40",
@@ -794,7 +912,9 @@ const DB = {
       "desc": "Mini machine status tile.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/atoms3r-dev-kit-with-0-85-inch-screen-8mb-psram-v1b",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b40.png",
+      "photo": "https://thepihut.com/collections/m5stack-atom-series"
     },
     {
       "id": "b41",
@@ -805,7 +925,9 @@ const DB = {
       "desc": "R03 two-wheel rover or M08 stepper demonstration.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.cytron.io/c-raspberry-pi-display/p-maker-pi-rp2040-simplifying-robotics-with-raspberry-pi-rp2040",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b41.png",
+      "photo": "https://thepihut.com/products/maker-pi-rp2040"
     },
     {
       "id": "b42",
@@ -816,7 +938,9 @@ const DB = {
       "desc": "Portable coding and wiring practice kit.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.cytron.io/c-development-tools/p-maker-nano-rp2040-simplifying-projects-with-raspberry-pi-rp2040",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b42.png",
+      "photo": "https://www.cytron.io/p-maker-nano-rp2040-simplifying-projects-with-raspberry-pi-rp2040"
     },
     {
       "id": "b43",
@@ -827,7 +951,9 @@ const DB = {
       "desc": "First electronics lab for teachers.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.cytron.io/c-electronic-components/c-wire-cable/p-maker-uno-simplifying-arduino-for-education",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b43.png",
+      "photo": "https://evelta.com/maker-uno-simplifying-arduino-for-education/"
     },
     {
       "id": "b44",
@@ -838,7 +964,9 @@ const DB = {
       "desc": "Classroom mobile robot and odometry platform.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.pololu.com/product/3544",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b44.png",
+      "photo": "https://core-electronics.com.au/romi-32u4-control-board.html"
     },
     {
       "id": "b45",
@@ -849,7 +977,9 @@ const DB = {
       "desc": "Line maze robot spare board.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.pololu.com/product/5006",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b45.png",
+      "photo": "https://eckstein-shop.de/Pololu-3pi-2040-Control-Board"
     },
     {
       "id": "b46",
@@ -860,7 +990,9 @@ const DB = {
       "desc": "Motorized cam and follower classroom project.",
       "hint": "Host required • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/3093",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b46.png",
+      "photo": "https://shop.pimoroni.com/products/adafruit-crickit-for-circuit-playground-express"
     },
     {
       "id": "b47",
@@ -871,7 +1003,9 @@ const DB = {
       "desc": "Multi-joint arm controller expansion.",
       "hint": "Host required • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/815",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b47.png",
+      "photo": "https://shop.pimoroni.com/products/adafruit-16-channel-12-bit-pwm-servo-driver"
     },
     {
       "id": "b48",
@@ -882,7 +1016,9 @@ const DB = {
       "desc": "Motor expansion for Nano or Pico rovers.",
       "hint": "Host required • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.sparkfun.com/sparkfun-motor-driver-dual-tb6612fng-with-headers.html",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b48.png",
+      "photo": "https://makersupplies.sg/products/sparkfun-motor-driver-dual-tb6612fng-with-headers-rob-14450?srsltid=AfmBOoq3cg85XjgGhnwv49pn1UySfZC1zkAnTz-KHPrCZqR-nW7SNzIr"
     },
     {
       "id": "b49",
@@ -893,7 +1029,9 @@ const DB = {
       "desc": "Wireless R03 upgrade and camera rover.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.dfrobot.com/product-2743.html",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b49.png",
+      "photo": "https://botland.store/arduino-compatible-boards-dfrobot/24113-dfrobot-romeo-esp32-s3-robot-development-board-with-camera-6959420924127.html"
     },
     {
       "id": "b50",
@@ -904,7 +1042,9 @@ const DB = {
       "desc": "Small robot arm or motor test fixture.",
       "hint": "Host required • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/atomic-motion-base-v1-2-with-power-monitor",
-      "div": "Robotics"
+      "div": "Robotics",
+      "img": "photos/b50.png",
+      "photo": "https://mauser.pt/095-7961/m5stack-atomic-motion-base-v1-2-controlador-de-servo-motores-e-motores-dc-4-2-c-bateria"
     },
     {
       "id": "b51",
@@ -915,7 +1055,9 @@ const DB = {
       "desc": "Five-experiment starter lab.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/3333",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b51.png",
+      "photo": "https://blog.adafruit.com/2017/10/12/getting-started-with-adafruit-circuit-playground-express-msmakecode-arduino-circuitpython/"
     },
     {
       "id": "b52",
@@ -926,7 +1068,9 @@ const DB = {
       "desc": "Wireless motion and sound lesson.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/4333",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b52.png",
+      "photo": "https://robu.in/product/adafruit-circuit-playground-bluefruit-bluetooth-low-energy/"
     },
     {
       "id": "b53",
@@ -937,7 +1081,9 @@ const DB = {
       "desc": "Classroom reaction timer and tilt game.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://microbit.org/buy/bbc-microbit-single/",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b53.png",
+      "photo": "https://kitronik.co.uk/products/56100-bbc-micro-bit-v2-board-only"
     },
     {
       "id": "b54",
@@ -948,7 +1094,9 @@ const DB = {
       "desc": "Gesture recognition or machine sound experiment.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nano-33-ble-sense-rev2-with-headers",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b54.png",
+      "photo": "https://store.arduino.cc/products/nano-33-ble-sense-rev2-with-headers"
     },
     {
       "id": "b55",
@@ -959,7 +1107,9 @@ const DB = {
       "desc": "Bench vibration trend monitor.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nicla-sense-me",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b55.png",
+      "photo": "https://store.arduino.cc/products/nicla-sense-me"
     },
     {
       "id": "b56",
@@ -970,7 +1120,9 @@ const DB = {
       "desc": "Smart home desk button.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://store.arduino.cc/products/nano-matter",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b56.png",
+      "photo": "https://rees52.com/products/official-arduino-nano-matter-development-board-with-pre-soldered-headers-for-smart-home-iot-projects"
     },
     {
       "id": "b57",
@@ -981,7 +1133,9 @@ const DB = {
       "desc": "Handheld environment and motion lab.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/4500",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b57.png",
+      "photo": "https://www.microcenter.com/product/620781/adafruit-industries-clue-nrf52840-express-w-bluetooth-le"
     },
     {
       "id": "b58",
@@ -992,7 +1146,9 @@ const DB = {
       "desc": "Room comfort and desk dashboard.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.adafruit.com/product/4985",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b58.png",
+      "photo": "https://www.dhm-online.com/adafruit/9778-adafruit-funhouse-wifi-home-automation-development-board.html"
     },
     {
       "id": "b59",
@@ -1003,7 +1159,9 @@ const DB = {
       "desc": "Portable menu-driven sensor laboratory.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.seeedstudio.com/Wio-Terminal-p-4509.html",
-      "div": "Education"
+      "div": "Education",
+      "img": "photos/b59.png",
+      "photo": "https://www.adafruit.com/product/4707"
     },
     {
       "id": "b60",
@@ -1014,7 +1172,9 @@ const DB = {
       "desc": "Workshop telemetry gateway.",
       "hint": "Linux computer • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://shop.m5stack.com/products/m5stack-coremp135-w-stm32mp135d",
-      "div": "Machines"
+      "div": "Machines",
+      "img": "photos/b60.png",
+      "photo": "https://thepihut.com/products/m5stack-coremp135-with-stm32mp135d?srsltid=AfmBOoqWZLSoIG8imr2WjMlTb8czENxnUFjN5HQUuVaY-66_n9TtBMwV"
     },
     {
       "id": "b61",
@@ -1025,7 +1185,9 @@ const DB = {
       "desc": "Round focus timer with tilt gestures.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-lcd-1.28.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b61.png",
+      "photo": "https://thepihut.com/products/esp32-s3-development-board-with-1-28-round-touch-lcd"
     },
     {
       "id": "b62",
@@ -1036,7 +1198,9 @@ const DB = {
       "desc": "Push-to-talk wearable display.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/product/esp32-s3-touch-amoled-2.06.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b62.png",
+      "photo": "https://www.electrokit.com/en/utvecklingskort-smartklocka-esp32-s3-2.06amoledtouch"
     },
     {
       "id": "b63",
@@ -1047,7 +1211,9 @@ const DB = {
       "desc": "PC volume dial or productivity control.",
       "hint": "Board or kit • Easy integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-knob-touch-lcd-1.8.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b63.png",
+      "photo": "https://www.hellasdigital.gr/electronics/displays/waveshare-esp32-s3-1-8inch-knob-display-development-board/"
     },
     {
       "id": "b64",
@@ -1058,7 +1224,9 @@ const DB = {
       "desc": "Field reminder and check-in watch.",
       "hint": "Board or kit • Advanced integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://lilygo.cc/en-us/products/t-watch-s3",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b64.png",
+      "photo": "https://mauser.pt/095-5962/lilygo-ttgo-t-watch-s3-smartwatch-de-open-source-com-esp32-s3-e-lora-868mhz-prateado"
     },
     {
       "id": "b65",
@@ -1069,7 +1237,9 @@ const DB = {
       "desc": "Round voice dashboard for Cellio.",
       "hint": "Board or kit • Medium integration. Check the board revision, connectors and supply requirements before designing the enclosure.",
       "url": "https://www.waveshare.com/esp32-s3-touch-amoled-1.75.htm",
-      "div": "Accessories"
+      "div": "Accessories",
+      "img": "photos/b65.png",
+      "photo": "https://leoforward.com/products/waveshare-esp32-s3-1-75inch-amoled-round-touch-display-development-board-32-bit-lx7-dual-core-466-466-qspi-dual-digital-microphones-array-esp32-with-display-with-gps?variant=48876835209453"
     },
     {
       "id": "A21",
