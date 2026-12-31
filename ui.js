@@ -92,9 +92,12 @@ function diagram(x){
  return '<svg aria-hidden="true" viewBox="0 0 240 160"><g transform="rotate(-12 120 80)">'+art+'</g></svg>'
 }
 const showRefs=CONFIG.showReferencePhotos!==false;
-function visual(x){if(x.photo&&!showRefs)return '<div class="visual">'+diagram(x)+'</div>';if(x.photo&&showRefs)return '<div class="visual reference"><img loading="lazy" src="assets/'+esc(x.img)+'" alt="'+esc(x.name)+' reference image"><span>Reference image</span></div>';return '<div class="visual">'+(x.img?'<img loading="lazy" src="assets/'+esc(x.img)+'" class="'+(x.code||x.concept?'':'part')+'" alt="">':diagram(x))+'</div>'}
+// Spool photos already carry the printed logo. Third-party reference photos stay unbranded.
+const printed=x=>x.colors||x.id==='bundle';
+function visual(x){if(x.photo&&!showRefs)return '<div class="visual">'+diagram(x)+'</div>';if(x.photo&&showRefs)return '<div class="visual reference"><img loading="lazy" src="assets/'+esc(x.img)+'" alt="'+esc(x.name)+' reference image"><span>Reference image</span></div>';return '<div class="visual">'+(x.img?'<img loading="lazy" src="assets/'+esc(x.img)+'" class="'+(x.code||x.concept||printed(x)?'':'part')+'" alt="">'+(printed(x)?'':'<i class="made"></i>'):diagram(x))+'</div>'}
 let filter='',limit=12,onlySaved=false,boardLimit=5;
 const cats=AI?Object.values(DB.div):['Prototype kits','Boards','Filament','Motion','Sensors','Hardware','Cables','Printer parts','Equipment','Bulk packs','Accessories'];
+const covers=['A22','R03','M09','E01','b01','pla','sg90','hc','wire','hotend'];
 function sub(){
  let opt=AI?['Prototype design','Concept']:filter==='Boards'?unique(DB.goods.filter(x=>x.cat==='Boards').map(x=>x.family||'Controller')).sort():Object.values(DB.div);
  $('sub').innerHTML='<option value="">'+(AI?'All stages':filter==='Boards'?'All board types':'All divisions')+'</option>'+opts(opt);
@@ -105,7 +108,8 @@ function reset(f='',only=false){
 }
 function render(){
  const term=$('find').value.trim().toLowerCase(),sort=$('sort').value,refine=$('sub').value;
- $('chips').innerHTML=['',...cats].map(c=>'<button class="chip" aria-pressed="'+(filter===c&&!onlySaved)+'" data-category="'+esc(c)+'">'+esc(c||'All')+'</button>').join('');
+ $('chips').innerHTML=['',...cats].map(c=>{const inside=(AI?DB.projects:DB.goods).filter(x=>!c||c===(AI?x.div:x.cat)),cover=inside.find(x=>covers.includes(x.id))||inside[0];
+ return '<button class="chip" aria-pressed="'+(filter===c&&!onlySaved)+'" data-category="'+esc(c)+'">'+(c&&cover?visual(cover).replace(/alt="[^"]*"/,'alt=""').replace('<span>Reference image</span>',''):'')+'<span>'+esc(c||(AI?'All projects':'All parts'))+'<small>'+inside.length+(AI?' project':' item')+(inside.length===1?'':'s')+'</small></span></button>'}).join('');
  const mapDiv={'Machines':DB.div.M,'Robotics':DB.div.R,'Education':DB.div.E};
  let a=(AI?DB.projects:DB.goods).filter(x=>{let div=mapDiv[x.div]||x.div||x.cat;
  return (!onlySaved||saved.includes(x.id))&&(!filter||filter===(AI?x.div:x.cat))&&(!refine||refine===(AI?(x.concept?'Concept':'Prototype design'):filter==='Boards'?x.family||'Controller':div))&&[x.name,x.id,x.cat,x.desc,x.family,x.spec,x.div,...(x.parts||[])].join(' ').toLowerCase().includes(term)});
@@ -113,7 +117,7 @@ function render(){
  if(sort==='az')a.sort((x,y)=>x.name.localeCompare(y.name));
  if(sort==='low'||sort==='high')a.sort((x,y)=>!x.price&&!y.price?0:!x.price?1:!y.price?-1:(x.price-y.price)*(sort==='low'?1:-1));
  $('status').textContent=(onlySaved?'Saved • ':'')+a.length+(AI?' projects':' items')+' / '+Math.min(limit,a.length)+' shown';
- $('grid').innerHTML=a.slice(0,limit).map(x=>'<button class="card" data-item="'+x.id+'">'+visual(x)+'<div class="meta"><div class="kind">'+esc(AI?(x.concept?'Concept':x.id)+' / '+x.div:(x.cat==='Boards'?x.family||'Controller':x.cat)+' / '+x.id)+'</div><h3>'+esc(x.name)+'</h3><p>'+esc(x.spec)+'</p><div class="price">'+(AI?'Open project':x.price?'Est. '+money(x.price):'Request price')+' <span>↗</span></div></div></button>').join('')||'<p class="full">'+(onlySaved?'No matching saved projects. Open a project and select Save project.':'No matches. Try a broader term or clear the filters.')+'</p>';
+ $('grid').innerHTML=a.slice(0,limit).map(x=>'<button class="card" data-item="'+x.id+'">'+visual(x)+'<div class="meta"><div class="kind">'+esc(AI?(x.concept?'Concept':'Prototype')+' / '+x.div:x.cat==='Boards'?'Boards / '+(x.family||'Controller'):x.cat)+'</div><h3>'+esc(x.name)+'</h3><p>'+esc(x.spec)+'</p>'+(x.colors?'<div class="dots">'+x.colors.map(i=>'<i style="background:'+DB.colors[i][1]+'"></i>').join('')+'<small>'+x.colors.length+(x.colors.length===1?' colour':' colours')+'</small></div>':'')+'<div class="price">'+(AI?'Open project':x.price?'<b>'+money(x.price)+' <small>est.</small></b>':'<small>Price by quote</small>')+' <span class="cta">'+(AI?'→':'View &amp; add')+'</span></div></div></button>').join('')||'<p class="full">'+(onlySaved?'No matching saved projects. Open a project and select Save project.':'No matches. Try a broader term or clear the filters.')+'</p>';
  $('more').hidden=a.length<=limit;
 }
 function findBoard(){
@@ -150,7 +154,7 @@ function product(x,q=1){
  share(x.id);
  const update=()=>{$('subtotal').textContent=x.price?'Est. '+money(clamp($('number').value,99999)*x.price):'Quoted by email'};update();$('number').oninput=update;
  if(x.colors){
- function paint(){$('selected').textContent='Colour · '+DB.colors[color][0];all('.swatch').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.color===color));document.querySelector('#content img').src='assets/reel-'+color+'.webp'}
+ function paint(){$('selected').textContent='Colour · '+DB.colors[color][0];all('.swatch').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.color===color));document.querySelector('#content img').src='assets/'+(x.spool==='light'?'reel-light-':'reel-')+color+'.webp'}
  all('.swatch').forEach(b=>b.onclick=()=>{color=+b.dataset.color;paint()});paint()
  }
  if(mix){

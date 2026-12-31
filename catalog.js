@@ -117,7 +117,8 @@ const DB = {
         4
       ],
       "opts": null,
-      "img": "reel-4.webp"
+      "spool": "light",
+      "img": "reel-light-4.webp"
     },
     {
       "id": "bundle",
@@ -129,7 +130,7 @@ const DB = {
       "price": 89.99,
       "colors": null,
       "opts": null,
-      "img": "spectrum.webp"
+      "img": "bundle.webp"
     },
     {
       "id": "plate",
